@@ -1,37 +1,13 @@
-# Version control
+﻿# Version control
 .git/
 .github/
 .gitignore
+.gitattributes
 
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-MANIFEST
-
-# Virtual environments
-.venv/
-venv/
-ENV/
-env/
-.env
+# Rust build artifacts
+target/
+**/*.rs.bk
+Cargo.lock
 
 # IDE and editors
 .vscode/
@@ -39,6 +15,12 @@ env/
 *.swp
 *.swo
 *~
+*.iml
+
+# Environment files
+.env
+.env.local
+.env.*.local
 
 # OS generated files
 .DS_Store
@@ -50,24 +32,16 @@ ehthumbs.db
 Thumbs.db
 
 # Documentation and examples
-*.md
 docs/
 examples/
-*.txt.bak
+README.md
+DEPLOYMENT_FIXES.md
+LICENSE
 
-# Test files and coverage
+# Test files
 tests/
-test_*.py
 .coverage
 .pytest_cache/
-.tox/
-htmlcov/
-
-# Terraform
-*.tfstate
-*.tfstate.*
-.terraform/
-*.tfvars
 
 # Logs and temporary files
 *.log
@@ -77,12 +51,15 @@ temp/
 
 # Development tools
 .pre-commit-config.yaml
-.flake8
-.pylintrc
-setup.cfg
-pyproject.toml
+build.ps1
+quick-build.ps1
+fast-build.ps1
 
-# Deployment docs (not needed in container)
-DEPLOYMENT_FIXES.md
-PROJECT_COMPLETION.md
-TEST_FIXES_SUMMARY.md
+# Claude
+.claude
+
+# Docker
+Dockerfile
+Dockerfile.dev
+docker-compose.yml
+docker-compose.*.yml
